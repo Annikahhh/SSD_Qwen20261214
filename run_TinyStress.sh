@@ -10,7 +10,7 @@ download_dir=${data_root}/raw
 extract_root=${data_root}/audio
 audio_dir=${data_root}/audio
 json_root=data-json/TinyStress
-prompt_file=/datas/store162/annhung/Qwen3-SLU/prompt/prompt_s.txt   # 可指定外部 prompt 檔案，空字串則使用 prepare_macslu_jsonl.py 內建 prompt
+prompt_file=./prompt/prompt_s.txt   # 可指定外部 prompt 檔案，空字串則使用 prepare_macslu_jsonl.py 內建 prompt
 target="text_s"
 
 # training config

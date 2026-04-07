@@ -27,6 +27,6 @@
         "finetune_type":"full",
         "lora_mode":"audio_encoder_llm_backbone",
         "dtype": "auto",
-        "freeze_components": ["audio_tower"]
+        "freeze_components": ["thinker.audio_tower"]
     }
 ]
