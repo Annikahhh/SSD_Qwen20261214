@@ -11,10 +11,10 @@
         "save_steps": 200,
         "save_total_limit": 5,
         "logging_steps": 10,
-        "dataloader_num_workers": 2,
+        "dataloader_num_workers": 4,
         "dataloader_pin_memory": true,
         "dataloader_persistent_workers": true,
-        "dataloader_prefetch_factor": 2,
+        "dataloader_prefetch_factor": 4,
         "lr_scheduler_type": "linear",
         "max_new_tokens": 256,
         "do_sample": false,
@@ -23,8 +23,8 @@
         "train_task":"asr_ssd",
         "spec_aug": {
             "apply": true,
-            "freq_mask_param": 27,
-            "time_mask_param": 50
+            "freq_mask_param": 15,
+            "time_mask_param": 30
         }
     },
     {
